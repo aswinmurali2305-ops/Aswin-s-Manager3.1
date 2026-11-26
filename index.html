@@ -600,7 +600,7 @@ save();
 }
 
 // WHATSAPP SHARING
-// Payment reminder added.
+// Updated friendly payment reminder
 
 function share(name){
 
@@ -628,7 +628,11 @@ msg+=
 msg+=`
 Total Due: $${data.length*15}
 
-Hey, please send the total pending of *$${data.length*15} ASAP* and please send me a screenshot of it for updating.`;
+Hey ${name} 😊,
+
+Just a friendly reminder that your pending balance is *$${data.length*15}*. Please send the payment at your earliest convenience and kindly share a screenshot so I can update my records.
+
+Thank you!`;
 
 let url=
 "https://api.whatsapp.com/send?text="
